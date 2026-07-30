@@ -13,7 +13,7 @@ import './index.css';
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
     <BrowserRouter>
-      <ScrollToTop>
+      <ScrollToTop/>
         <ToastProvider>
           <AuthProvider>
             <CurrencyProvider>
@@ -27,7 +27,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
             </CurrencyProvider>
           </AuthProvider>
         </ToastProvider>
-      </ScrollToTop>
+      
     </BrowserRouter>
   </React.StrictMode>
 );
