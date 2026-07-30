@@ -74,12 +74,12 @@ export default function MiniCartDrawer({ open, onClose }) {
                         onClick={() =>
                           updateQty(item.id, item.shade, item.qty - 1)
                         }
-                        className="w-7 h-7 rounded-full border border-border hover:bg-gray-100"
+                        className="w-8 h-8 rounded-full border border-border dark:border-gray-500 bg-white dark:bg-[#2B2435] text-ink dark:text-white hover:bg-gray-100 dark:hover:bg-[#3A3146] transition flex items-center justify-center"
                       >
                         −
                       </button>
 
-                      <span className="font-semibold w-6 text-center">
+                      <span className="font-semibold w-6 text-center text-ink dark:text-white">
                         {item.qty}
                       </span>
 
@@ -87,7 +87,7 @@ export default function MiniCartDrawer({ open, onClose }) {
                         onClick={() =>
                           updateQty(item.id, item.shade, item.qty + 1)
                         }
-                        className="w-7 h-7 rounded-full border border-border hover:bg-gray-100"
+                        className="w-8 h-8 rounded-full border border-border dark:border-gray-500 bg-white dark:bg-[#2B2435] text-ink dark:text-white hover:bg-gray-100 dark:hover:bg-[#3A3146] transition flex items-center justify-center"
                       >
                         +
                       </button>

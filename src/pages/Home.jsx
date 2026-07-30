@@ -192,7 +192,7 @@ export default function Home() {
                   <div className="font-semibold text-[13px] mb-2">1. Your skin type</div>
                   <div className="flex gap-2 flex-wrap">
                     {['Dry', 'Oily', 'Combination', 'Normal'].map((s) => (
-                      <button key={s} onClick={() => setQuizSkin(s)} className={`px-3.5 py-2 rounded-full border-2 text-[13px] font-semibold ${quizSkin === s ? 'border-accent bg-[#FFE3EC]' : 'border-border'}`}>
+                      <button key={s} onClick={() => setQuizSkin(s)} className={`px-3.5 py-2 rounded-full border-2 text-[13px] font-semibold ${quizSkin === s ? 'border-accent bg-[#FFE3EC]/50' : 'border-border'}`}>
                         {s}
                       </button>
                     ))}
@@ -202,7 +202,7 @@ export default function Home() {
                   <div className="font-semibold text-[13px] mb-2">2. What are you shopping for?</div>
                   <div className="flex gap-2 flex-wrap">
                     {['skincare', 'makeup', 'haircare', 'fragrance'].map((c) => (
-                      <button key={c} onClick={() => setQuizCategory(c)} className={`px-3.5 py-2 rounded-full border-2 text-[13px] font-semibold capitalize ${quizCategory === c ? 'border-accent bg-[#FFE3EC]' : 'border-border'}`}>
+                      <button key={c} onClick={() => setQuizCategory(c)} className={`px-3.5 py-2 rounded-full border-2 text-[13px] font-semibold capitalize ${quizCategory === c ? 'border-accent bg-[#FFE3EC]/50' : 'border-border'}`}>
                         {c}
                       </button>
                     ))}
