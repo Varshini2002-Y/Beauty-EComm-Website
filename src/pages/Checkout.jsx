@@ -100,7 +100,7 @@ export default function Checkout() {
     );
   }
 
-  const inputCls = 'px-3.5 py-3 rounded-xl border border-border text-sm';
+  const inputCls = 'px-3.5 py-3 rounded-xl border border-border dark:border-darkBorder bg-white dark:bg-darkBg text-ink dark:text-white placeholder:text-gray-400 dark:placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-accent text-sm';
 
   return (
     <div className="bg-cream dark:bg-darkBg text-ink dark:text-white min-h-screen">
@@ -153,7 +153,7 @@ export default function Checkout() {
                   <button
                     key={id}
                     onClick={() => setPayment(id)}
-                    className={`px-4 py-2.5 rounded-xl border-2 text-[13px] font-semibold ${payment === id ? 'border-accent bg-[#FFE3EC]' : 'border-border'}`}
+                    className={`px-4 py-2.5 rounded-xl border-2 text-[13px] font-semibold ${payment === id ? 'border-accent bg-[#FFE3EC]/50' : 'border-border'}`}
                   >
                     {icon} {label}
                   </button>
@@ -164,7 +164,7 @@ export default function Checkout() {
                   <input value={form.cardNumber} onChange={setField('cardNumber')} placeholder="Card number" className={`${inputCls} w-full mb-3 box-border`} />
                   <div className="grid grid-cols-2 gap-3">
                     <input value={form.cardExpiry} onChange={setField('cardExpiry')} placeholder="MM/YY" className={inputCls} />
-                    <input value={form.cardCvc} onChange={setField('cardCvc')} placeholder="CVC" className={inputCls} />
+                    <input value={form.cardCvc} onChange={setField('cardCvc')} placeholder="CVC/CVV" className={inputCls} />
                   </div>
                 </>
               )}
@@ -186,8 +186,12 @@ export default function Checkout() {
               ))}
             </div>
             <div className="flex gap-2 mb-4">
-              <input value={couponCode} onChange={(e) => setCouponCode(e.target.value)} placeholder="Coupon code" className="flex-1 px-3.5 py-2.5 rounded-full border border-border text-[13px]" />
-              <button
+              <input
+                value={couponCode}
+                onChange={(e) => setCouponCode(e.target.value)}
+                placeholder="Coupon code"
+                className="flex-1 px-3.5 py-2.5 rounded-full border border-border dark:border-darkBorder bg-white dark:bg-darkBg text-ink dark:text-white placeholder:text-gray-400 dark:placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-accent text-[13px]"
+              />              <button
                 onClick={() => {
                   const code = couponCode.trim().toUpperCase();
                   setAppliedCoupon(COUPONS[code] ? code : null);

@@ -56,18 +56,39 @@ export default function Login() {
 
           <div className="flex flex-col gap-3.5">
             {isSignup && (
-              <input value={form.name} onChange={setField('name')} placeholder="Full name" className="px-4 py-3 rounded-xl border border-border text-sm w-full box-border" />
-            )}
-            <input value={form.email} onChange={setField('email')} placeholder="Email address" className="px-4 py-3 rounded-xl border border-border text-sm w-full box-border" />
-            <input value={form.password} onChange={setField('password')} type="password" placeholder="Password" className="px-4 py-3 rounded-xl border border-border text-sm w-full box-border" />
-
+              <input
+                value={form.name}
+                onChange={setField('name')}
+                placeholder="Full name"
+                className="px-4 py-3 rounded-xl border border-border dark:border-darkBorder bg-white dark:bg-darkBg text-ink dark:text-white placeholder:text-gray-400 dark:placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-accent text-sm w-full box-border"
+              />)}
+            <input
+              value={form.email}
+              onChange={setField('email')}
+              placeholder="Email address"
+              className="px-4 py-3 rounded-xl border border-border dark:border-darkBorder bg-white dark:bg-darkBg text-ink dark:text-white placeholder:text-gray-400 dark:placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-accent text-sm w-full box-border"
+            />
+            <input
+              type="password"
+              value={form.password}
+              onChange={setField('password')}
+              placeholder="Password"
+              className="px-4 py-3 rounded-xl border border-border dark:border-darkBorder bg-white dark:bg-darkBg text-ink dark:text-white placeholder:text-gray-400 dark:placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-accent text-sm w-full box-border"
+            />
             {isSignup && (
               <div>
                 <label className="text-xs font-bold text-subtle block mb-1.5">Country / Region</label>
-                <select value={form.country} onChange={setField('country')} className="px-4 py-3 rounded-xl border border-border text-sm w-full box-border">
+                <select
+                  value={form.country}
+                  onChange={setField('country')}
+                  className="px-4 py-3 rounded-xl border border-border dark:border-darkBorder bg-white dark:bg-darkBg text-ink dark:text-white focus:outline-none focus:ring-2 focus:ring-accent text-sm w-full box-border"
+                >
                   <option value="">Select your country</option>
+
                   {COUNTRIES.map((c) => (
-                    <option key={c.code} value={c.code}>{c.name}</option>
+                    <option key={c.code} value={c.code}>
+                      {c.name}
+                    </option>
                   ))}
                 </select>
               </div>
