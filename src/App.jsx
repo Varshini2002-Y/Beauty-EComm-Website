@@ -7,6 +7,7 @@ import Wishlist from './pages/Wishlist.jsx';
 import Checkout from './pages/Checkout.jsx';
 import Login from './pages/Login.jsx';
 import Toast from './components/Toast.jsx';
+import ScrollToTop from './components/ScrollToTop';
 
 export default function App() {
   return (
